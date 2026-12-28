@@ -1,0 +1,2 @@
+# Eazy-ai
+Eazy ai
